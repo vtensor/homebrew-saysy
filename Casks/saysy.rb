@@ -7,7 +7,7 @@ cask "saysy" do
   desc "Voice dictation that types into any app, using your Claude Code or Codex login"
   homepage "https://github.com/vtensor/saysy"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   # Saysy is built on your Mac with a stable local signature, so macOS keeps
   # its Microphone and Accessibility grants across updates.
