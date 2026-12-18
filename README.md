@@ -4,7 +4,7 @@
 brew tap vtensor/saysy && brew trust vtensor/saysy && brew install --cask saysy
 ```
 
-Homebrew 6 asks you to trust third-party taps once.
+Newer Homebrew versions ask you to trust third-party taps once.
 
 Update with `brew upgrade --cask --greedy saysy`. Remove with `brew uninstall --cask saysy`.
 
